@@ -1,0 +1,2 @@
+document.querySelectorAll(".suggestion").forEach(button=>button.addEventListener("click",()=>{const out=document.getElementById("demo-response");if(out)out.textContent="Interface preview only — the AI service is not connected yet.";}));
+const searchButton=document.getElementById("search-demo");if(searchButton)searchButton.addEventListener("click",()=>{const out=document.getElementById("search-message");if(out)out.textContent="Demo only: connect a verified judgment source before enabling search.";});
